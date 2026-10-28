@@ -1,7 +1,0 @@
-[
-    {
-        "name": "Ollama",
-        "vendor": "ollama",
-        "url": "http://host.docker.internal:11434"
-    }
-]

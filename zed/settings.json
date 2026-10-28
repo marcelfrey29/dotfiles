@@ -6,31 +6,54 @@
     "telemetry": {
         "diagnostics": false,
         "metrics": false,
-        "anthropic_retention": false
+        "anthropic_retention": false,
     },
     // General
     "use_podman": true,
-    // AI Master Settings
-    "disable_ai": true,
+    // AI
+    "disable_ai": false,
+    "language_models": {
+        "open_router": {
+            "api_url": "https://inference.hetzner.com/api/v1",
+            "available_models": [
+                {
+                    "display_name": "Qwen 3.8 (Hetzner Inference)",
+                    "name": "Qwen3.8-27B",
+                    "max_tokens": 150000,
+                    "supports_tools": true,
+                    "supports_images": false,
+                    "reasoning_effort": "medium",
+                },
+                {
+                    "display_name": "Qwen 3.6 (Hetzner Inference)",
+                    "name": "Qwen3.6-35B-A3B",
+                    "max_tokens": 150000,
+                    "supports_tools": true,
+                    "supports_images": false,
+                    "reasoning_effort": "medium",
+                },
+            ],
+        },
+    },
     // UI
     "title_bar": {
         "show_menus": true,
-        "show_sign_in": false
+        "show_sign_in": false,
     },
     "toolbar": {},
     "status_bar": {},
     "scrollbar": {
-        "show": "always"
+        "show": "always",
     },
     "tab_bar": {},
     "tabs": {
         "show_close_button": "always",
         "file_icons": true,
         "git_status": true,
-        "show_diagnostics": "all"
+        "show_diagnostics": "all",
     },
     "preview_tabs": {
-        "enabled": false
+        "enabled": false,
     },
     "gutter": {},
     // Font
@@ -43,9 +66,9 @@
     "ui_font_weight": 400.0,
     "ui_font_family": ".ZedSans",
     "ui_font_features": {},
-    "markdown_preview_font_size": 16.0,
     "markdown_preview": {
-        "max_width": 1000
+        "font_size": 16.0,
+        "max_width": 1000,
     },
     "agent_buffer_font_size": 15,
     "agent_ui_font_size": 15.0,
@@ -58,7 +81,7 @@
         "bold_folder_labels": true,
         "entry_spacing": "standard",
         "git_status_indicator": true,
-        "diagnostic_badges": true
+        "diagnostic_badges": true,
     },
     "git_panel": {
         "dock": "left",
@@ -67,35 +90,43 @@
         "file_icons": true,
         "tree_view": true,
         "status_style": "icon",
-        "group_by": "none"
+        "group_by": "staging",
     },
     "outline_panel": {
         "dock": "right",
-        "default_width": 300
+        "default_width": 300,
     },
     "collaboration_panel": {
-        "dock": "right"
+        "dock": "right",
     },
     "agent": {
+        "threads_sidebar": {
+            "position": "right",
+        },
+        "default_profile": "ask",
+        "default_model": {
+            "provider": "ollama",
+            "model": "gemma4:12b",
+            "enable_thinking": true,
+        },
         "dock": "right",
-        "sidebar_side": "right",
         "default_width": 500,
-        "play_sound_when_agent_done": "always"
+        "play_sound_when_agent_done": "always",
     },
     "terminal": {
         "dock": "bottom",
-        "show_count_badge": true
+        "show_count_badge": true,
     },
     "debugger": {
-        "dock": "bottom"
+        "dock": "bottom",
     },
     // Git
     "git": {
         "enable_status": true,
         "inline_blame": {
             "location": "status_bar",
-            "show_commit_summary": true
-        }
+            "show_commit_summary": true,
+        },
     },
     "diff_view_style": "split",
     // Editor
@@ -108,7 +139,7 @@
     "completion_menu_item_kind": "symbol",
     "completion_menu_scrollbar": "always",
     "completions": {
-        "words_min_length": 1
+        "words_min_length": 1,
     },
     "code_lens": "on",
     "diagnostics": {
@@ -116,25 +147,53 @@
         "inline": {
             "min_column": 0,
             "padding": 4,
-            "enabled": true
-        }
+            "enabled": true,
+        },
     },
     "inlay_hints": {
         "enabled": true,
-        "show_background": false
+        "show_background": false,
     },
     // Theme
+    "icon_theme": "Catppuccin Latte",
     "theme": {
         "mode": "system",
-        "light": "Ayu Light Custom",
-        "dark": "Ayu Dark Custom"
+        "light": "Catppuccin Latte - No Italics",
+        "dark": "Catppuccin Macchiato - No Italics",
+    },
+    "theme_overrides": {
+        "Catppuccin Latte - No Italics": {
+            "editor.active_line_number": "#04a5e5",
+            "modified": "#04a5e5",
+            "vim.insert.background": "#04a5e5",
+            "vim.normal.background": "#9ca0b0",
+            "vim.visual.background": "#df8e1d",
+            "vim.visual_line.background": "#df8e1d",
+            "players": [{ "cursor": "#04a5e5" }],
+        },
+        "Catppuccin Macchiato - No Italics": {
+            "editor.active_line_number": "#7dc4e4",
+            "modified": "#7dc4e4",
+            "vim.insert.background": "#7dc4e4",
+            "vim.normal.background": "#8087a2",
+            "vim.visual.background": "#eed49f",
+            "vim.visual_line.background": "#eed49f",
+            "players": [{ "cursor": "#7dc4e4" }],
+        },
     },
     // Extension
     "auto_install_extensions": {
+        // Theme
+        "catppuccin-icons": true,
+        // Tooling
+        "editorconfig": true,
+        "git-firefly": true,
         "dockerfile": true,
-        "terraform": true,
+        // Language Support
         "html": true,
         "astro": true,
-        "biome": true
-    }
+        "biome": true,
+        "toml": true,
+        "terraform": true,
+    },
 }
