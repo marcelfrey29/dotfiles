@@ -72,7 +72,7 @@ declare homebrew_cask_list_full_os=(
     # "microsoft-powerpoint"
     # "microsoft-onenote"
     # "microsoft-outlook"
-    "zotero"
+    # "zotero"
     # Developer Tools
     "zed"
     "visual-studio-code"
