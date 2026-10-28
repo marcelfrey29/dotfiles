@@ -1,7 +1,7 @@
 {
     "name": "Dotfiles",
     "build": {
-        "dockerfile": "Dockerfile"
+        "dockerfile": "Dockerfile",
     },
     "mounts": [
         // Command History Persistence & Sharing
@@ -9,17 +9,17 @@
         // SSH Config & Keys from host machine
         "source=${localEnv:HOME}${localEnv:USERPROFILE}/.ssh,target=/root/.ssh,type=bind",
         // Use Kubernetes Config from host machine
-        "source=${localEnv:HOME}${localEnv:USERPROFILE}/.kube/config,target=/root/.kube/config,type=bind"
+        "source=${localEnv:HOME}${localEnv:USERPROFILE}/.kube/config,target=/root/.kube/config,type=bind",
     ],
     "features": {
         // Access Docker from the host machine
         "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {
-            "moby": false
-        }
+            "moby": false,
+        },
     },
     "customizations": {
         "zed": {
-            "extensions": []
+            "extensions": ["editorconfig", "git-firefly", "dockerfile"],
         },
         "vscode": {
             "extensions": [
@@ -30,9 +30,7 @@
                 // Syntax Highlighting
                 "redhat.vscode-xml",
                 "redhat.vscode-yaml",
-                // Other
-                "gruntfuggly.todo-tree"
-            ]
-        }
-    }
+            ],
+        },
+    },
 }

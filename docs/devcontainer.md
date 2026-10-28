@@ -68,7 +68,7 @@ RUN cd ~ && git clone https://github.com/marcelfrey29/dotfiles.git && cd dotfile
 {
     "customizations": {
         "zed": {
-            "extensions": [],
+            "extensions": ["editorconfig", "git-firefly", "dockerfile"],
         },
         "vscode": {
             "extensions": [
@@ -77,8 +77,6 @@ RUN cd ~ && git clone https://github.com/marcelfrey29/dotfiles.git && cd dotfile
                 // Syntax Highlighting
                 "redhat.vscode-xml",
                 "redhat.vscode-yaml",
-                // Other
-                "gruntfuggly.todo-tree",
             ],
         },
     },
