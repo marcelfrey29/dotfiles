@@ -81,6 +81,9 @@ fi
 # Copilot
 (cd ./vscode ; ./copilot.sh)
 
+# Development Containers Manager (Config is copied in `home`)
+curl -fsSL https://raw.githubusercontent.com/marcelfrey29/development-containers-manager/main/install.sh | bash
+
 # Reload terminal config
 if [ -n "$ZSH_VERSION" ]; then
     # Running in zsh

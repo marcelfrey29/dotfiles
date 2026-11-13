@@ -1,0 +1,11 @@
+{
+    "containerEngine": "podman",
+    "dotfiles": {
+        "repo": "https://github.com/marcelfrey29/dotfiles",
+        "path": ".dotfiles"
+    },
+    "shell": "zsh",
+    "editor": {
+        "name": "zed"
+    }
+}

@@ -24,6 +24,7 @@ declare homebrew_formulae_list=(
     # Terminal
     "starship"
     "fzf"
+    "devcontainer"
     # Core Utils
     "wget"
     "tree"
