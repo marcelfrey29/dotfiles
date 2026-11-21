@@ -11,30 +11,8 @@
     // General
     "use_podman": true,
     // AI
-    "disable_ai": false,
-    "language_models": {
-        "open_router": {
-            "api_url": "https://inference.hetzner.com/api/v1",
-            "available_models": [
-                {
-                    "display_name": "Qwen 3.8 (Hetzner Inference)",
-                    "name": "Qwen3.8-27B",
-                    "max_tokens": 150000,
-                    "supports_tools": true,
-                    "supports_images": false,
-                    "reasoning_effort": "medium",
-                },
-                {
-                    "display_name": "Qwen 3.6 (Hetzner Inference)",
-                    "name": "Qwen3.6-35B-A3B",
-                    "max_tokens": 150000,
-                    "supports_tools": true,
-                    "supports_images": false,
-                    "reasoning_effort": "medium",
-                },
-            ],
-        },
-    },
+    "disable_ai": true,
+    "language_models": {},
     // UI
     "title_bar": {
         "show_menus": true,
@@ -100,15 +78,12 @@
         "dock": "right",
     },
     "agent": {
+        "favorite_models": [],
+        "thinking_display": "always_collapsed",
         "threads_sidebar": {
             "position": "right",
         },
-        "default_profile": "ask",
-        "default_model": {
-            "provider": "ollama",
-            "model": "gemma4:12b",
-            "enable_thinking": true,
-        },
+        "default_profile": "write",
         "dock": "right",
         "default_width": 500,
         "play_sound_when_agent_done": "always",
@@ -155,38 +130,45 @@
         "show_background": false,
     },
     // Theme
-    "icon_theme": "Catppuccin Latte",
+    "icon_theme": "Zed (Default)",
     "theme": {
         "mode": "system",
-        "light": "Catppuccin Latte - No Italics",
-        "dark": "Catppuccin Macchiato - No Italics",
+        "light": "GitHub Light",
+        "dark": "GitHub Dark Dimmed",
     },
     "theme_overrides": {
-        "Catppuccin Latte - No Italics": {
-            "editor.active_line_number": "#04a5e5",
-            "modified": "#04a5e5",
-            "vim.insert.background": "#04a5e5",
+        "GitHub Light": {
+            "editor.active_line_number": "#0969da",
+            "modified": "#0969da",
+            "vim.insert.background": "#0969da",
             "vim.normal.background": "#9ca0b0",
-            "vim.visual.background": "#df8e1d",
-            "vim.visual_line.background": "#df8e1d",
-            "players": [{ "cursor": "#04a5e5" }],
+            "vim.visual.background": "#ec6547",
+            "vim.visual_line.background": "#ec6547",
+            "players": [
+                {
+                    "cursor": "#0969da"
+                }
+            ],
         },
-        "Catppuccin Macchiato - No Italics": {
-            "editor.active_line_number": "#7dc4e4",
-            "modified": "#7dc4e4",
-            "vim.insert.background": "#7dc4e4",
+        "GitHub Dark Dimmed": {
+            "editor.active_line_number": "#6cb6ff",
+            "modified": "#6cb6ff",
+            "vim.insert.background": "#6cb6ff",
             "vim.normal.background": "#8087a2",
-            "vim.visual.background": "#eed49f",
-            "vim.visual_line.background": "#eed49f",
-            "players": [{ "cursor": "#7dc4e4" }],
+            "vim.visual.background": "#F69D50",
+            "vim.visual_line.background": "#F69D50",
+            "players": [
+                {
+                    "cursor": "#6cb6ff"
+                }
+            ],
         },
     },
     // Extension
     "auto_install_extensions": {
         // Theme
-        "catppuccin-icons": true,
+        "github-theme": true,
         // Tooling
-        "editorconfig": true,
         "git-firefly": true,
         "dockerfile": true,
         // Language Support
@@ -195,5 +177,13 @@
         "biome": true,
         "toml": true,
         "terraform": true,
+    },
+    // Other
+    "cli_default_open_behavior": "new_window",
+    "proxy": "",
+    "auto_indent": "preserve_indent",
+    "show_edit_predictions": false,
+    "edit_predictions": {
+        "allow_data_collection": "no",
     },
 }

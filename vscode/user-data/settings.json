@@ -15,6 +15,7 @@
     // Activity Bar
     "workbench.activityBar.location": "top",
     // Workbench
+    "workbench.experimental.modernUI": true,
     "workbench.tree.renderIndentGuides": "always",
     "workbench.tree.indent": 16,
     "workbench.settings.enableNaturalLanguageSearch": false,
@@ -35,7 +36,6 @@
     "workbench.editor.limit.perEditorGroup": true,
     "workbench.editorAssociations": {
         "*.md": "default", // Prevent that all Markdown files are opened with Runme
-        "*.runme.md": "runme"
     },
     "workbench.colorCustomizations": {
         "statusBar.background": "#00000000",
@@ -138,6 +138,8 @@
             "statusBar.foreground": "#006bbdff",
             "statusBar.debuggingForeground": "#006bbdff"
         },
+        "statusBar.foreground": "#6cb6ff",
+        "statusBar.debuggingForeground": "#6cb6ff"
     },
     // Explorer
     "explorer.confirmDelete": false,
@@ -165,6 +167,7 @@
         "~/.copilot/agents": true,
         ".claude/agents": true,
     },
+    "chat.viewSessions.orientation": "stacked",
     // Inline Chat
     "inlineChat.affordance": "gutter",
     "inlineChat.enableV2": true,
@@ -185,10 +188,6 @@
         "markdown": false,
         "md": false,
     },
-    // Tab-Autocompletion is very slow with Ollama causes a massive delay when typing characters.
-    // This is also the case when Ollama is not even running.
-    // For these reasons, it's disabled. 
-    "continue.enableTabAutocomplete": false,
     // Zen Mode
     "zenMode.hideLineNumbers": false,
     // Files
@@ -348,6 +347,7 @@
     "terminal.integrated.scrollback": 100000,
     "terminal.integrated.suggest.enabled": false,
     "terminal.integrated.defaultProfile.linux": "zsh",
+    "terminal.integrated.initialHint": false,
     // Extensions
     "extensions.ignoreRecommendations": true,
     // Language - Go
@@ -402,56 +402,10 @@
     "symbols.files.associations": {},
     "symbols.folders.associations": {},
     "symbols.hidesExplorerArrows": false,
-    // Todo-Tree
-    "todo-tree.general.showActivityBarBadge": true,
-    "todo-tree.highlights.highlightDelay": 0,
-    "todo-tree.highlights.useColourScheme": true,
-    "todo-tree.tree.expanded": true,
-    "todo-tree.tree.flat": true,
-    "todo-tree.tree.showCountsInTree": true,
-    // The values of the next two properties must be in order!
-    // Example: `todo-tree.general.tags[0]` (here `"TODO"`) must be the first element in 
-    // the `todo-tree.highlights.customHighlight` object (here: `"TODO": {}`).
-    "todo-tree.general.tags": [
-        "TODO",
-        "BUG",
-        "FIXME",
-        "FIXIT"
-    ],
-    "todo-tree.highlights.customHighlight": {
-        "TODO": {
-            "icon": "check-circle",
-            "iconColour": "#daaa3f",
-            "gutterIcon": true,
-            "foreground": "#000000",
-            "background": "#daaa3f"
-        },
-        "BUG": {
-            "icon": "x-circle",
-            "iconColour": "#F47067",
-            "gutterIcon": true,
-            "foreground": "#000000",
-            "background": "#F47067"
-        },
-        "FIXME": {
-            "icon": "alert",
-            "iconColour": "#F69D50",
-            "gutterIcon": true,
-            "foreground": "#000000",
-            "background": "#F69D50"
-        },
-        "FIXIT": {
-            "icon": "alert",
-            "iconColour": "#F69D50",
-            "gutterIcon": true,
-            "foreground": "#000000",
-            "background": "#F69D50"
-        }
-    },
     // Extensions - Vim
     "vim.useSystemClipboard": true,
     "vim.highlightedyank.enable": true,
-    "vim.highlightedyank.duration": 1500,
+    "vim.highlightedyank.duration": 2500,
     "vim.insertModeKeyBindings": [
         {
             "before": [
@@ -463,50 +417,14 @@
             ]
         }
     ],
-    "vim.statusBarColorControl": false,
-    "vim.statusBarColors.normal": [
-        "#00000000",
-        "#818b98",
-    ],
-    "vim.statusBarColors.insert": [
-        "#00000000",
-        "#6cb6ff"
-    ],
-    "vim.statusBarColors.visual": [
-        "#00000000",
-        "#6bc46d"
-    ],
-    "vim.statusBarColors.visualline": [
-        "#00000000",
-        "#6bc46d"
-    ],
-    "vim.statusBarColors.commandlineinprogress": [
-        "#0969da",
-        "#f6f8fa"
-    ],
-    "vim.statusBarColors.searchinprogressmode": [
-        "#9a6700",
-        "#f6f8fa"
-    ],
-    "vim.statusBarColors.surroundinputmode": [
-        "#8250df",
-        "#f6f8fa"
-    ],
     // Dev Containers
-    "dotfiles.targetPath": "~/.dotfiles",
-    "dotfiles.repository": "marcelfrey29/dotfiles",
     "dev.containers.gitCredentialHelperConfigLocation": "global",
     "dev.containers.defaultExtensions": [
-        // General
-        "gruntfuggly.todo-tree",
         "editorconfig.editorconfig",
-        // Markdown
-        "bierner.github-markdown-preview",
-        // Copilot
-        "github.copilot-chat",
-        // Syntax Highlighting
-        "redhat.vscode-xml",
-        "redhat.vscode-yaml"
     ],
     "dev.containers.experimentalAppleContainerSupport": false,
+    "dev.containers.dockerPath": "podman",
+    "json.schemaDownload.trustedDomains": {
+        "https://opencode.ai": true,
+    },
 }

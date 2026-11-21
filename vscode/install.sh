@@ -33,14 +33,13 @@ function vscode_install_extensions() {
 # "dev.containers.defaultExtensions" setting.
 # Project-specific extensions should be added to the respective project.
 declare vscode_extension_list=(
-    # General 
     "github.github-vscode-theme"
     "miguelsolorio.symbols"
     "vscodevim.vim"
-    "ms-vscode-remote.remote-containers"
-    # Syntax Highlighting
+    "editorconfig.editorconfig"
     "redhat.vscode-xml"
     "redhat.vscode-yaml"
+    "ms-vscode-remote.remote-containers"
 )
 
 vscode_install_extensions "${vscode_extension_list[@]}"
