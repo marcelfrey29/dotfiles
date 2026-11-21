@@ -7,5 +7,27 @@
     "shell": "zsh",
     "editor": {
         "name": "zed"
-    }
+    },
+    "mounts": [
+        {
+            "hostPath": "~/.ssh",
+            "containerPath": "/root/.ssh"
+        },
+        {
+            "hostPath": "~/.gitconfig",
+            "containerPath": "/root/.gitconfig"
+        },
+        {
+            "hostPath": "~/.config/opencode/",
+            "containerPath": "/root/.config/opencode/"
+        },
+        {
+            "hostPath": "~/.agents/",
+            "containerPath": "/root/.agents/"
+        },
+        {
+            "hostPath": "~/.cmd-history",
+            "containerPath": "/root/.cmd-history"
+        }
+    ]
 }
