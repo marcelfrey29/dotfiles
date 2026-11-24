@@ -25,33 +25,23 @@ if [[ "$confirmation" = "y" ]]; then
     fullBackupRootPath=$(pwd)
     echo "$fullBackupRootPath"
 
-    # List of Devices 
+    # List of Devices
     declare devices=(
         "Marcels-MBP-14"
     )
 
-    # Type of Backup: Encrypted or Decrypted
-    declare backupType=(
-        "Decrypted"
-        "Encrypted"
-    )
-
     # Directories for backups
     declare backupPaths=(
+        "Cryptomator-Nextcloud-Vault"
         "Developer"
-        "Marcels-Documents"
-        "Marcels-Images"
-        "Marcels-Music"
-        "Marcels-Videos"
-        "Marcels-Workspaces"
-        "Local"
+        "Local-Home"
+        "Nextcloud"
+        "Manual-Backups"
     )
 
     # The backup variant for each path (Tool of the Backup)
     declare backupVariants=(
-        "By-Date-Backup"
         "Free-File-Sync-Backup"
-        "Manual-Backups"
     )
 
     # Create directories:
@@ -70,17 +60,14 @@ if [[ "$confirmation" = "y" ]]; then
     #     |    |    +- Strategy 2
     #     |    + Device 2
     # ==================================================
-    
+
     # Device
     for device in "${devices[@]}"; do
-        # Type
-        for type in "${backupType[@]}"; do
-            # Paths
-            for backup_path in "${backupPaths[@]}"; do
-                # Strategy
-                for variant in "${backupVariants[@]}"; do
-                    mkdir -p "$fullBackupRootPath/$device/$type/$backup_path/$variant";
-                done
+        # Paths
+        for backup_path in "${backupPaths[@]}"; do
+            # Strategy
+            for variant in "${backupVariants[@]}"; do
+                mkdir -p "$fullBackupRootPath/$device/$type/$backup_path/$variant";
             done
         done
     done

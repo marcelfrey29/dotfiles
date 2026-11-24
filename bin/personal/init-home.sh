@@ -4,14 +4,14 @@ echo "Setting up Marcels Home Directory...."
 
 cd ~
 
+# Nextcloud as main data directory (synced with Nextcloud)
+mkdir -p Nextcloud
+
 # Cryptomator Mount Points
-mkdir -p Marcels-Documents
-mkdir -p Marcels-Images
-mkdir -p Marcels-Music
-mkdir -p Marcels-Videos
-mkdir -p Marcels-Workspaces
+mkdir -p Cryptomator-Nextcloud-Vault
 
 # Developer
+mkdir -p Developer/Codeberg/marcelfrey29
 mkdir -p Developer/GitHub/marcelfrey29
 mkdir -p Developer/GitLab/marcelfrey29
 mkdir -p Developer/Local/marcelfrey29
@@ -25,4 +25,4 @@ mkdir -p .docker_volumes
 mkdir -p .cmd-history
 mkdir -p .kube
 
-echo "Home directory is ready."
+echo "Marcels Home directory is ready."

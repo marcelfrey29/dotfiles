@@ -1,5 +1,12 @@
 #!/usr/bin/env bash
 
+# Create an SSH Key Pair and add the public key to a remote machine for passwordless SSH access.
+# If the key pair already exists, it will be reused. Otherwise, a new key pair will be created.
+#
+# The SSH Config of the host should include the following line: `IdentityFile ~/.ssh/remote-machines`
+# 
+# Login with: `ssh -i ./remote-machines '<user>@<ip>'`
+
 echo "[INFO] Adding SSH Key to Remote Machine..."
 
 # Create Key Pair if it doesn't exist.
