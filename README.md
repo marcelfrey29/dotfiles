@@ -99,3 +99,10 @@ I got inspiration from following repositories:
 - https://github.com/holman/dotfiles
 - https://github.com/mathiasbynens/dotfiles
 - https://github.com/paulirish/dotfiles
+
+## Development
+
+```bash
+# Run SAST Scan locally
+trivy fs --scanners vuln,secret,misconfig .
+```
