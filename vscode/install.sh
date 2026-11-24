@@ -2,6 +2,7 @@
 
 echo "Copying VS Code User Config..."
 
+mkdir -p ~/Library/Application\ Support/Code/User
 rsync \
     -vrh \
     ./user-data/ ~/Library/Application\ Support/Code/User;

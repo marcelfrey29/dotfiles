@@ -1,5 +1,6 @@
 echo "Copying Zed Config..."
 
+mkdir -p ~/.config/zed
 rsync \
     -avh \
     --exclude "install.sh" \

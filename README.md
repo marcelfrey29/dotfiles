@@ -30,6 +30,7 @@ To install the dotfiles, simply clone the repository and run one of the install 
 
 - `install.sh`: Link to `install-dotfiles.sh`
 - `install-dotfiles.sh`: Minimal installation, ideal for Devcontainers
+- `install-full-os.sh`: Full OS Setup
 
 > [!NOTE]
 > To install the dotfiles on your main OS, you must run the installation script from outside the Devcontainer.
@@ -50,7 +51,7 @@ cd dotfiles
 ./install.sh
 
 # Full System and Application Configuration
-./install.sh --full-os
+./install-full-os.sh
 ```
 
 ### Development Containers Manager Dotfiles

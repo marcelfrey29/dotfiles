@@ -44,7 +44,7 @@ fi
 echo "Following packages are outdated:"
 brew outdated
 echo "Updating outdated packages..."
-brew upgrade
+brew upgrade -y
 
 # Cleanup
 echo "Cleaning up..."

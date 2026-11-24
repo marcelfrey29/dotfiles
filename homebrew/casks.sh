@@ -29,7 +29,7 @@ function brew_cask_install() {
             echo "\"$list_item\" is already installed."
         else
             echo "Installing \"$list_item\"..."
-            brew install --cask "$list_item"
+            brew install -y --cask "$list_item"
             echo "Installed \"$list_item\"."
         fi
     done

@@ -2,6 +2,9 @@
 .DS_Store
 ._*
 
+# Devcontainer
+.Trash-0
+
 # Node.js
 **/node_modules/
 **/dist/

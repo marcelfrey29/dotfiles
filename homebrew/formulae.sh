@@ -13,7 +13,7 @@ function brew_formulas_install() {
             echo "\"$list_item\" is already installed."
         else
             echo "Installing \"$list_item\"..."
-            brew install "$list_item"
+            brew install -y "$list_item"
             echo "Installed \"$list_item\"."
         fi
     done
