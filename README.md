@@ -28,9 +28,10 @@
 
 To install the dotfiles, simply clone the repository and run one of the install scripts.
 
-- `install.sh`: Link to `install-dotfiles.sh`
-- `install-dotfiles.sh`: Minimal installation, ideal for Devcontainers
-- `install-full-os.sh`: Full OS Setup
+- `install-dotfiles.sh`: Minimal installation, ideal for Devcontainers (ocerrides shell configurations)
+- `install-full-os.sh`: Full OS Setup and Application configuration (incl. VS Code & Zed config, use with caution)
+- `install-full-os-with-personal.sh`: Like `install-full-os.sh` but with setup of home directory (Not recommended if you're not me)
+- `install.sh`: Common entrypoint, links to `install-dotfiles.sh`
 
 > [!NOTE]
 > To install the dotfiles on your main OS, you must run the installation script from outside the Devcontainer.
