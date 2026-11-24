@@ -14,7 +14,7 @@
 
 ## Tenets
 
-- Support for macOS, Linux, and VS Code Dev Containers
+- Support for macOS, Linux, and VS Code Devcontainers
     - Work seamlessly across different operating systems and projects
     - Dev Containers must work out of the box (_see security_)
 - Security as job zero
@@ -26,13 +26,18 @@
 
 ## Installation
 
-To install the dotfiles, simply clone the repository and run the install script.
+To install the dotfiles, simply clone the repository and run one of the install scripts.
+
+- `install.sh`: Link to `install-dotfiles.sh`
+- `install-dotfiles.sh`: Minimal installation, ideal for Devcontainers
+
+> [!NOTE]
+> To install the dotfiles on your main OS, you must run the installation script from outside the Devcontainer.
+
+### Manual Installation
 
 > [!IMPORTANT]
 > To use `git` on macOS, the XCode Command Line Tools are required: Run `xcode-select --install` and install them.
-
-> [!NOTE]
-> To install the dotfiles on your main OS, you must run the `./install.sh [--full-os]` script from outside the Dev Container.
 
 ```bash
 # Clone the Repository
@@ -41,12 +46,25 @@ git clone https://github.com/marcelfrey29/dotfiles.git
 # Change to dofiles directory
 cd dotfiles
 
-# Terminal Config & Base Packages
+# Minimal Installation, ideal for Devcontainers
 ./install.sh
 
 # Full System and Application Configuration
 ./install.sh --full-os
 ```
+
+### Development Containers Manager Dotfiles
+
+The [Development Containers Manager (`dcm`)](https://github.com/marcelfrey29/development-containers-manager) can automatically setup dotfiles in Devcontainers.
+For automatic setup, simply add the following line to your configuration stored in `~/.devcontainer/dcm-config.json`.
+
+```json
+{
+    "dotfiles": { "repo": "https://github.com/marcelfrey29/dotfiles", "path": ".dotfiles" }
+}
+```
+
+### VS Code Dotfiles
 
 VS Code Dev Containers support Dotfiles out of the box.
 Simply add the following configuration to your VS Code Settings.
